@@ -2,7 +2,8 @@ Material de consulta sobre GIT : https://git-scm.com/docs
 Material de consulta do BootStrap : http://getbootstrap.com/docs/3.3/components/  
 Escolhe de tema do bootStrap : https://bootswatch.com/  
 
-Comandos:  
+Comandos:
+    
 git clone  
 git checkout -b atualiza-grupo  
 gti add  
@@ -11,3 +12,8 @@ git push origin atualiza=grupo
 git checkout master  
 git merge atualiza-grupo  
 git branch -d atualizar-grupo  
+
+Links para pequisa para conhecer sobre MONGO DB:  
+http://www.devmedia.com.br/introducao-ao-mongodb/30792  
+https://pt.slideshare.net/canderson/mongodb-27304932  
+http://www.macoratti.net/13/03/net_mongo.htm  
