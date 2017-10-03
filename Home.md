@@ -17,3 +17,6 @@ Links para pequisa para conhecer sobre MONGO DB:
 http://www.devmedia.com.br/introducao-ao-mongodb/30792  
 https://pt.slideshare.net/canderson/mongodb-27304932  
 http://www.macoratti.net/13/03/net_mongo.htm  
+
+Gravadores de vídeo:  
+http://www.techtudo.com.br/dicas-e-tutoriais/noticia/2014/12/lista-tem-cinco-programas-gratuitos-para-gravar-tela-do-seu-computador.html
