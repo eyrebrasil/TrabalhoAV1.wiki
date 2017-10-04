@@ -26,6 +26,6 @@ http://www.macoratti.net/13/03/net_mongo.htm
 Gravadores de vídeo:  
 http://www.techtudo.com.br/dicas-e-tutoriais/noticia/2014/12/lista-tem-cinco-programas-gratuitos-para-gravar-tela-do-seu-computador.html  
   
-Como disponibilizar comentários do Facebook no site: 
+Como disponibilizar comentários do Facebook no site:  
 https://developers.facebook.com/docs/plugins/comments  
 http://www.melhorweb.com.br/artigo/321-Como-inserir-no-seu-site-o-plugin-de-comentarios-do-Facebook.htm  
