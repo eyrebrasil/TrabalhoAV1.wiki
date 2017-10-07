@@ -5,16 +5,16 @@ Escolhe de tema do bootStrap : https://bootswatch.com/
 Comandos:
     
 git clone  
-git checkout -b <nomeDoBranch>  
+git checkout -b nomeDoBranch    
 gti add  
 git commit -m "atualizei grupo"  
-git push origin <nomeDoBranch>  
+git push origin nomeDoBranch  
 git checkout master  
-git merge <nomeDoBranch>  
-git branch -d <nomeDoBranch>  
+git merge nomeDoBranch   
+git branch -d nomeDoBranch    
   
 Para atualizar o seu branch em relação à master:  
-git checkout <nomeDoBranch>  
+git checkout nomeDoBranch    
 git merge master  
   
 Links para pequisa para conhecer sobre MONGO DB:  
