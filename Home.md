@@ -19,6 +19,8 @@ git checkout nomeDoBranch
 git merge master    
   
     
+***
+
 Links para pequisa para conhecer sobre MONGO DB:  
 http://www.devmedia.com.br/introducao-ao-mongodb/30792  
 http://www.melhorweb.com.br/artigo/321-Como-inserir-no-seu-site-o-plugin-de-comentarios-do-Facebook.htm  
