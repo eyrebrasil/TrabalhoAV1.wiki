@@ -13,7 +13,7 @@ git checkout master
 git merge <nomeDoBranch>  
 git branch -d <nomeDoBranch>  
   
-Para atualizar o seu branch em relação à master:
+Para atualizar o seu branch em relação à master:  
 git checkout <nomeDoBranch>  
 git merge master  
   
