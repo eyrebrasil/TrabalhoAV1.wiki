@@ -5,14 +5,18 @@ Escolhe de tema do bootStrap : https://bootswatch.com/
 Comandos:
     
 git clone  
-git checkout -b atualiza-grupo  
+git checkout -b <nomeDoBranch>  
 gti add  
 git commit -m "atualizei grupo"  
-git push origin atualiza=grupo  
+git push origin <nomeDoBranch>  
 git checkout master  
-git merge atualiza-grupo  
-git branch -d atualizar-grupo  
-
+git merge <nomeDoBranch>  
+git branch -d <nomeDoBranch>  
+  
+Para atualizar o seu branch em relação à master:
+git checkout <nomeDoBranch>  
+git merge master  
+  
 Links para pequisa para conhecer sobre MONGO DB:  
 http://www.devmedia.com.br/introducao-ao-mongodb/30792  
 http://www.melhorweb.com.br/artigo/321-Como-inserir-no-seu-site-o-plugin-de-comentarios-do-Facebook.htm  
