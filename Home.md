@@ -36,4 +36,7 @@ http://www.techtudo.com.br/dicas-e-tutoriais/noticia/2014/12/lista-tem-cinco-pro
   
 Como disponibilizar comentários do Facebook no site:  
 https://developers.facebook.com/docs/javascript  
+  
+Detalhamento sobre branch: https://cscw-class.github.io  
+
 
