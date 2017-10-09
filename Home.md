@@ -33,5 +33,8 @@ Como disponibilizar comentários do Facebook no site:
 https://developers.facebook.com/docs/javascript  
   
 Detalhamento sobre branch: https://cscw-class.github.io  
+Links que estavam no dropdown do navbar do site :  
+<li><a href="https://university.mongodb.com/?_ga=2.176597285.1662106704.1507502631-575913859.1507502631">Aprenda</a></li>  
+<li><a href="https://www.mongodb.com/download-center#atlas">Download MONGODB</a></li>
 
 
